@@ -297,12 +297,48 @@ Previous versions of the project documentation are preserved through GitHub's co
 - [Original README](https://github.com/Lostmortal/DungeonsHUD/blob/8abb6e87d0d073daa104def0c685ecaa4e6c0030/README.md)
 - [Original README Commit](https://github.com/Lostmortal/DungeonsHUD/commit/8abb6e87d0d073daa104def0c685ecaa4e6c0030)
 
-## Feedback & Bug Reports
+## Bug Reports & Feedback
 
-Feedback, suggestions, and bug reports are welcome.
+Found a bug, visual glitch, or unexpected behavior?
 
-- [GitHub Repository](https://github.com/Lostmortal/DungeonsHUD)
-- [Report an Issue](https://github.com/Lostmortal/DungeonsHUD/issues)
+Please report it through our official GitHub Issues page.
+
+[Report a Bug – GitHub Issues](https://github.com/Lostmortal/DungeonsHUD/issues)
+
+When submitting a report, please include:
+
+- Your Minecraft version.
+- Your DungeonsHUD version.
+- A description of the issue.
+- Screenshots, if available.
+
+Feedback, suggestions, and ideas are always welcome!
+
+---
+
+## Developers
+
+- **LostMortal**
+- **Wholy**
+
+## Community & Official Links
+
+- 🌐 [LostMortal Official Website](https://lostmortal.com/)
+- 🌐 [Wholy Official Website](https://wholy.tv/)
+- 💬 [Join Our Discord Server](https://discord.com/invite/4uGXB8T)
+- 💻 [DungeonsHUD GitHub Repository](https://github.com/Lostmortal/DungeonsHUD)
+
+---
+
+## Disclaimer
+
+DungeonsHUD is an independent, unofficial Minecraft Java
+modification inspired by Minecraft Dungeons II.
+
+This project is not affiliated with or endorsed by Mojang
+Studios or Microsoft.
+
+All product names and trademarks belong to their respective owners.
 
 ---
 
